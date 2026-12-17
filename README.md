@@ -1,6 +1,6 @@
 # 👋 Hi There, I'm Om  
 
-I'm passionate about **Machine Learning, Generative AI, and Agentic AI** — constantly exploring how intelligent systems can solve real-world problems and unlock new possibilities.  
+I'm passionate about **Machine Learning, Generative AI— constantly exploring how intelligent systems can solve real-world problems and unlock new possibilities.  
 Currently on a journey from **Python basics → Data Science → Machine Learning → Generative AI → Agentic AI → Projects**, with a focus on continuous growth.  
 
 I enjoy solving problems through code and believe in lifelong learning. 🌱
@@ -48,19 +48,7 @@ I enjoy solving problems through code and believe in lifelong learning. 🌱
 
 ---
 
-### 🚀 Currently Exploring  
-<p align="left">
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/LangChain-00FFFF?style=for-the-badge&logoColor=black" />
-  <img src="https://img.shields.io/badge/HuggingFace-FFB000?style=for-the-badge&logo=huggingface&logoColor=white" />
-</p>
 
----
 
 ## 📊 GitHub Stats  
 
@@ -77,11 +65,6 @@ I enjoy solving problems through code and believe in lifelong learning. 🌱
 - 🎬🎵 Like watching **Movies** and listening to **Music**  
 - 📖 **Learning and exploring research papers**
 
----
-
-## 💡 Quote I Believe In  
-
-*"Even if we master one skill, there’s always another lesson waiting to be learned."*  
 
 ---
 
